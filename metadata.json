@@ -1,0 +1,6 @@
+{
+  "name": "Bistrot Kiro'o Tchop",
+  "description": "Site vitrine pour Bistrot Kiro'o Tchop, spécialités Breakfast to go, Crêpes & Coffee à Damas, Yaoundé.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
